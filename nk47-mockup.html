@@ -1,0 +1,2234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>NK47 Unisex Salon & Bridal</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600;700&family=Great+Vibes&display=swap" rel="stylesheet"/>
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+
+  <style>
+    /* ============================================
+       CSS VARIABLES - NK47 BRAND COLORS
+    ============================================ */
+    :root {
+      --royal-gold: #D4AF37;
+      --gold-light: #F0D978;
+      --gold-dark: #B8960C;
+      --rich-black: #1A1A1A;
+      --deep-black: #111111;
+      --blush-pink: #F4C2C2;
+      --soft-pink: #FFF0F3;
+      --light-pink: #FFF5F7;
+      --emerald-green: #A8D5BA;
+      --deep-emerald: #2E8B57;
+      --cream-white: #FFF8F0;
+      --pure-white: #FFFFFF;
+      --charcoal: #333333;
+      --light-grey: #F5F5F5;
+      --medium-grey: #888888;
+      --font-heading: 'Playfair Display', serif;
+      --font-body: 'Poppins', sans-serif;
+      --font-accent: 'Great Vibes', cursive;
+      --gold-shadow: 0 4px 15px rgba(212, 175, 55, 0.3);
+      --soft-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+      --card-shadow: 0 8px 30px rgba(0, 0, 0, 0.1);
+    }
+
+    /* ============================================
+       RESET & BASE
+    ============================================ */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: var(--font-body);
+      color: var(--charcoal);
+      background: var(--cream-white);
+      overflow-x: hidden;
+    }
+
+    h1, h2, h3, h4 {
+      font-family: var(--font-heading);
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    ul {
+      list-style: none;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* ============================================
+       SECTION STYLING
+    ============================================ */
+    .section-tag {
+      font-family: var(--font-accent);
+      color: var(--royal-gold);
+      font-size: 1.3rem;
+      margin-bottom: 5px;
+      display: block;
+    }
+
+    .section-title {
+      font-size: 2.5rem;
+      color: var(--rich-black);
+      margin-bottom: 10px;
+      position: relative;
+    }
+
+    .section-subtitle {
+      color: var(--medium-grey);
+      font-size: 1rem;
+      margin-bottom: 50px;
+      font-weight: 300;
+    }
+
+    .section-header {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    .gold-line {
+      width: 80px;
+      height: 3px;
+      background: linear-gradient(90deg, var(--gold-dark), var(--royal-gold), var(--gold-light));
+      margin: 15px auto;
+      border-radius: 2px;
+    }
+
+    /* ============================================
+       TOP BAR
+    ============================================ */
+    .top-bar {
+      background: var(--deep-black);
+      color: var(--medium-grey);
+      padding: 8px 0;
+      font-size: 0.8rem;
+    }
+
+    .top-bar .container {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .top-bar a {
+      color: var(--royal-gold);
+      margin-left: 15px;
+      transition: 0.3s;
+    }
+
+    .top-bar a:hover {
+      color: var(--gold-light);
+    }
+
+    .top-bar-left span {
+      margin-right: 20px;
+    }
+
+    .top-bar-left i {
+      color: var(--royal-gold);
+      margin-right: 5px;
+    }
+
+    /* ============================================
+       NAVBAR
+    ============================================ */
+    .navbar {
+      background: var(--rich-black);
+      padding: 15px 0;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      box-shadow: 0 2px 20px rgba(0, 0, 0, 0.3);
+    }
+
+    .navbar .container {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .logo-icon {
+      width: 50px;
+      height: 50px;
+      background: linear-gradient(135deg, var(--royal-gold), var(--gold-dark));
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: var(--font-heading);
+      font-weight: 700;
+      font-size: 0.7rem;
+      color: var(--rich-black);
+      border: 2px solid var(--royal-gold);
+    }
+
+    .logo-text h2 {
+      font-family: var(--font-heading);
+      color: var(--royal-gold);
+      font-size: 1.5rem;
+      letter-spacing: 2px;
+      line-height: 1.2;
+    }
+
+    .logo-text span {
+      color: var(--medium-grey);
+      font-size: 0.7rem;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      font-family: var(--font-body);
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 30px;
+      align-items: center;
+    }
+
+    .nav-links a {
+      color: var(--pure-white);
+      font-size: 0.9rem;
+      font-weight: 400;
+      transition: 0.3s;
+      position: relative;
+      letter-spacing: 0.5px;
+    }
+
+    .nav-links a::after {
+      content: '';
+      position: absolute;
+      bottom: -5px;
+      left: 0;
+      width: 0%;
+      height: 2px;
+      background: var(--royal-gold);
+      transition: 0.3s;
+    }
+
+    .nav-links a:hover {
+      color: var(--royal-gold);
+    }
+
+    .nav-links a:hover::after {
+      width: 100%;
+    }
+
+    .btn-book {
+      background: linear-gradient(135deg, var(--royal-gold), var(--gold-dark));
+      color: var(--rich-black) !important;
+      padding: 10px 25px;
+      border-radius: 50px;
+      font-weight: 600;
+      font-size: 0.85rem;
+      transition: 0.3s;
+      letter-spacing: 0.5px;
+    }
+
+    .btn-book::after {
+      display: none !important;
+    }
+
+    .btn-book:hover {
+      transform: translateY(-2px);
+      box-shadow: var(--gold-shadow);
+      color: var(--rich-black) !important;
+    }
+
+    /* ============================================
+       HERO SECTION
+    ============================================ */
+    .hero {
+      background: linear-gradient(135deg, var(--rich-black) 0%, #2a1a0a 50%, var(--rich-black) 100%);
+      min-height: 90vh;
+      display: flex;
+      align-items: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero::before {
+      content: '';
+      position: absolute;
+      top: -50%;
+      right: -20%;
+      width: 600px;
+      height: 600px;
+      background: radial-gradient(circle, rgba(212,175,55,0.1) 0%, transparent 70%);
+      border-radius: 50%;
+    }
+
+    .hero::after {
+      content: '';
+      position: absolute;
+      bottom: -30%;
+      left: -10%;
+      width: 400px;
+      height: 400px;
+      background: radial-gradient(circle, rgba(244,194,194,0.08) 0%, transparent 70%);
+      border-radius: 50%;
+    }
+
+    .hero .container {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 60px;
+      position: relative;
+      z-index: 2;
+    }
+
+    .hero-content {
+      flex: 1;
+    }
+
+    .hero-tagline {
+      font-family: var(--font-accent);
+      color: var(--royal-gold);
+      font-size: 1.8rem;
+      margin-bottom: 10px;
+    }
+
+    .hero h1 {
+      font-size: 3.5rem;
+      color: var(--pure-white);
+      line-height: 1.2;
+      margin-bottom: 10px;
+    }
+
+    .hero h1 span {
+      color: var(--royal-gold);
+      display: block;
+    }
+
+    .hero-desc {
+      color: var(--medium-grey);
+      font-size: 1.05rem;
+      line-height: 1.8;
+      margin-bottom: 30px;
+      max-width: 500px;
+      font-weight: 300;
+    }
+
+    .hero-buttons {
+      display: flex;
+      gap: 15px;
+      margin-bottom: 40px;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, var(--royal-gold), var(--gold-dark));
+      color: var(--rich-black);
+      padding: 14px 35px;
+      border-radius: 50px;
+      font-weight: 600;
+      font-size: 0.95rem;
+      transition: 0.3s;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      border: none;
+      cursor: pointer;
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-3px);
+      box-shadow: var(--gold-shadow);
+    }
+
+    .btn-secondary {
+      background: transparent;
+      color: var(--pure-white);
+      padding: 14px 35px;
+      border-radius: 50px;
+      font-weight: 500;
+      font-size: 0.95rem;
+      transition: 0.3s;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      border: 1.5px solid var(--royal-gold);
+      cursor: pointer;
+    }
+
+    .btn-secondary:hover {
+      background: var(--royal-gold);
+      color: var(--rich-black);
+    }
+
+    .hero-stats {
+      display: flex;
+      gap: 40px;
+    }
+
+    .stat-item {
+      text-align: center;
+    }
+
+    .stat-number {
+      font-family: var(--font-heading);
+      font-size: 2rem;
+      color: var(--royal-gold);
+      font-weight: 700;
+    }
+
+    .stat-label {
+      color: var(--medium-grey);
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    .hero-image {
+      flex: 0.8;
+      position: relative;
+    }
+
+    .hero-image-wrapper {
+      width: 400px;
+      height: 500px;
+      border-radius: 200px 200px 20px 20px;
+      overflow: hidden;
+      border: 3px solid var(--royal-gold);
+      position: relative;
+      background: linear-gradient(135deg, var(--blush-pink), var(--emerald-green));
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .hero-image-placeholder {
+      text-align: center;
+      color: var(--charcoal);
+    }
+
+    .hero-image-placeholder i {
+      font-size: 5rem;
+      color: var(--royal-gold);
+      margin-bottom: 15px;
+      display: block;
+    }
+
+    .floating-card {
+      position: absolute;
+      background: rgba(255,255,255,0.95);
+      backdrop-filter: blur(10px);
+      padding: 15px 20px;
+      border-radius: 15px;
+      box-shadow: var(--card-shadow);
+    }
+
+    .floating-card-1 {
+      top: 30px;
+      right: -30px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .floating-card-1 .stars {
+      color: var(--royal-gold);
+      font-size: 0.8rem;
+    }
+
+    .floating-card-2 {
+      bottom: 60px;
+      left: -40px;
+      text-align: center;
+    }
+
+    .floating-card-2 i {
+      color: var(--deep-emerald);
+      font-size: 1.5rem;
+    }
+
+    /* ============================================
+       SERVICES SECTION
+    ============================================ */
+    .services {
+      padding: 100px 0;
+      background: var(--pure-white);
+    }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 25px;
+    }
+
+    .service-card {
+      background: var(--cream-white);
+      border-radius: 20px;
+      padding: 35px 25px;
+      text-align: center;
+      transition: 0.4s;
+      position: relative;
+      overflow: hidden;
+      border: 1px solid transparent;
+    }
+
+    .service-card::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 4px;
+      background: linear-gradient(90deg, var(--royal-gold), var(--gold-light));
+      transform: scaleX(0);
+      transition: 0.4s;
+    }
+
+    .service-card:hover {
+      transform: translateY(-10px);
+      box-shadow: var(--card-shadow);
+      border-color: rgba(212, 175, 55, 0.2);
+    }
+
+    .service-card:hover::before {
+      transform: scaleX(1);
+    }
+
+    .service-icon {
+      width: 80px;
+      height: 80px;
+      background: linear-gradient(135deg, var(--soft-pink), var(--blush-pink));
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 20px;
+      transition: 0.4s;
+    }
+
+    .service-card:hover .service-icon {
+      background: linear-gradient(135deg, var(--royal-gold), var(--gold-dark));
+    }
+
+    .service-icon i {
+      font-size: 1.8rem;
+      color: var(--royal-gold);
+      transition: 0.4s;
+    }
+
+    .service-card:hover .service-icon i {
+      color: var(--pure-white);
+    }
+
+    .service-card h3 {
+      font-size: 1.2rem;
+      margin-bottom: 10px;
+      color: var(--rich-black);
+    }
+
+    .service-card p {
+      color: var(--medium-grey);
+      font-size: 0.85rem;
+      line-height: 1.6;
+      margin-bottom: 15px;
+    }
+
+    .service-price {
+      font-family: var(--font-heading);
+      color: var(--royal-gold);
+      font-size: 1.1rem;
+      font-weight: 600;
+    }
+
+    .service-link {
+      color: var(--deep-emerald);
+      font-size: 0.85rem;
+      font-weight: 500;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      margin-top: 10px;
+      transition: 0.3s;
+    }
+
+    .service-link:hover {
+      color: var(--royal-gold);
+      gap: 10px;
+    }
+
+    /* ============================================
+       ABOUT SECTION
+    ============================================ */
+    .about {
+      padding: 100px 0;
+      background: var(--soft-pink);
+    }
+
+    .about .container {
+      display: flex;
+      align-items: center;
+      gap: 60px;
+    }
+
+    .about-image {
+      flex: 1;
+      position: relative;
+    }
+
+    .about-img-box {
+      width: 100%;
+      height: 450px;
+      border-radius: 20px;
+      overflow: hidden;
+      background: linear-gradient(135deg, var(--blush-pink), var(--emerald-green));
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border: 3px solid var(--royal-gold);
+    }
+
+    .about-img-box i {
+      font-size: 4rem;
+      color: var(--royal-gold);
+    }
+
+    .experience-badge {
+      position: absolute;
+      bottom: -20px;
+      right: -20px;
+      width: 120px;
+      height: 120px;
+      background: linear-gradient(135deg, var(--royal-gold), var(--gold-dark));
+      border-radius: 50%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      color: var(--rich-black);
+      box-shadow: var(--gold-shadow);
+    }
+
+    .experience-badge .number {
+      font-family: var(--font-heading);
+      font-size: 2.5rem;
+      font-weight: 700;
+      line-height: 1;
+    }
+
+    .experience-badge .text {
+      font-size: 0.65rem;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      font-weight: 600;
+    }
+
+    .about-content {
+      flex: 1;
+    }
+
+    .about-content .section-tag {
+      text-align: left;
+    }
+
+    .about-content .section-title {
+      text-align: left;
+      font-size: 2.2rem;
+    }
+
+    .about-content .gold-line {
+      margin: 15px 0;
+    }
+
+    .about-content p {
+      color: var(--charcoal);
+      line-height: 1.8;
+      margin-bottom: 20px;
+      font-weight: 300;
+    }
+
+    .about-features {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 15px;
+      margin: 25px 0;
+    }
+
+    .about-feature-item {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .about-feature-item i {
+      color: var(--deep-emerald);
+      font-size: 1.1rem;
+      width: 30px;
+      height: 30px;
+      background: rgba(46, 139, 87, 0.1);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .about-feature-item span {
+      font-size: 0.9rem;
+      font-weight: 500;
+    }
+
+    /* ============================================
+       WHY CHOOSE US
+    ============================================ */
+    .why-us {
+      padding: 100px 0;
+      background: var(--rich-black);
+      position: relative;
+    }
+
+    .why-us .section-title {
+      color: var(--pure-white);
+    }
+
+    .why-us .section-subtitle {
+      color: var(--medium-grey);
+    }
+
+    .why-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 25px;
+    }
+
+    .why-card {
+      background: rgba(255,255,255,0.05);
+      backdrop-filter: blur(10px);
+      border: 1px solid rgba(212, 175, 55, 0.15);
+      border-radius: 20px;
+      padding: 35px 25px;
+      text-align: center;
+      transition: 0.4s;
+    }
+
+    .why-card:hover {
+      background: rgba(255,255,255,0.1);
+      border-color: var(--royal-gold);
+      transform: translateY(-5px);
+    }
+
+    .why-card-icon {
+      width: 70px;
+      height: 70px;
+      background: linear-gradient(135deg, rgba(212,175,55,0.2), rgba(212,175,55,0.05));
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 20px;
+    }
+
+    .why-card-icon i {
+      font-size: 1.5rem;
+      color: var(--royal-gold);
+    }
+
+    .why-card h3 {
+      color: var(--pure-white);
+      font-size: 1.1rem;
+      margin-bottom: 10px;
+    }
+
+    .why-card p {
+      color: var(--medium-grey);
+      font-size: 0.8rem;
+      line-height: 1.6;
+    }
+
+    /* ============================================
+       GALLERY SECTION
+    ============================================ */
+    .gallery {
+      padding: 100px 0;
+      background: var(--pure-white);
+    }
+
+    .gallery-filters {
+      display: flex;
+      justify-content: center;
+      gap: 15px;
+      margin-bottom: 40px;
+    }
+
+    .filter-btn {
+      padding: 8px 25px;
+      border: 1.5px solid var(--royal-gold);
+      border-radius: 50px;
+      background: transparent;
+      color: var(--charcoal);
+      font-family: var(--font-body);
+      font-size: 0.85rem;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .filter-btn.active, .filter-btn:hover {
+      background: var(--royal-gold);
+      color: var(--rich-black);
+      font-weight: 600;
+    }
+
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 15px;
+    }
+
+    .gallery-item {
+      border-radius: 15px;
+      overflow: hidden;
+      position: relative;
+      cursor: pointer;
+      transition: 0.4s;
+      height: 250px;
+    }
+
+    .gallery-item:nth-child(1) {
+      grid-row: span 2;
+      height: 100%;
+    }
+
+    .gallery-item-inner {
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(135deg, var(--blush-pink), var(--emerald-green));
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .gallery-item-inner i {
+      font-size: 2.5rem;
+      color: var(--royal-gold);
+    }
+
+    .gallery-item-inner span {
+      font-size: 0.8rem;
+      color: var(--charcoal);
+      font-weight: 500;
+    }
+
+    .gallery-item:hover {
+      transform: scale(1.02);
+      box-shadow: var(--card-shadow);
+    }
+
+    .gallery-overlay {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background: linear-gradient(transparent, rgba(0,0,0,0.7));
+      padding: 20px;
+      opacity: 0;
+      transition: 0.4s;
+    }
+
+    .gallery-item:hover .gallery-overlay {
+      opacity: 1;
+    }
+
+    .gallery-overlay span {
+      color: var(--pure-white) !important;
+      font-size: 0.9rem;
+    }
+
+    /* ============================================
+       PRICING / PACKAGES
+    ============================================ */
+    .pricing {
+      padding: 100px 0;
+      background: var(--soft-pink);
+    }
+
+    .pricing-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 30px;
+    }
+
+    .pricing-card {
+      background: var(--pure-white);
+      border-radius: 25px;
+      padding: 40px 30px;
+      text-align: center;
+      transition: 0.4s;
+      position: relative;
+      border: 1px solid rgba(0,0,0,0.05);
+    }
+
+    .pricing-card.featured {
+      border: 2px solid var(--royal-gold);
+      transform: scale(1.05);
+    }
+
+    .pricing-card:hover {
+      box-shadow: var(--card-shadow);
+    }
+
+    .pricing-badge {
+      position: absolute;
+      top: -12px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: linear-gradient(135deg, var(--royal-gold), var(--gold-dark));
+      color: var(--rich-black);
+      padding: 5px 20px;
+      border-radius: 50px;
+      font-size: 0.75rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    .pricing-card h3 {
+      font-size: 1.4rem;
+      color: var(--rich-black);
+      margin-bottom: 10px;
+      margin-top: 10px;
+    }
+
+    .pricing-amount {
+      font-family: var(--font-heading);
+      font-size: 2.8rem;
+      color: var(--royal-gold);
+      font-weight: 700;
+      margin: 20px 0;
+    }
+
+    .pricing-amount small {
+      font-size: 1rem;
+      color: var(--medium-grey);
+      font-weight: 400;
+    }
+
+    .pricing-features {
+      text-align: left;
+      margin: 25px 0;
+    }
+
+    .pricing-features li {
+      padding: 8px 0;
+      font-size: 0.9rem;
+      color: var(--charcoal);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      border-bottom: 1px solid var(--light-grey);
+    }
+
+    .pricing-features li i {
+      color: var(--deep-emerald);
+      font-size: 0.8rem;
+    }
+
+    .pricing-features li i.fa-times {
+      color: #ccc;
+    }
+
+    .btn-pricing {
+      width: 100%;
+      padding: 14px;
+      border: 2px solid var(--royal-gold);
+      border-radius: 50px;
+      background: transparent;
+      color: var(--royal-gold);
+      font-family: var(--font-body);
+      font-size: 0.9rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .btn-pricing:hover, .pricing-card.featured .btn-pricing {
+      background: linear-gradient(135deg, var(--royal-gold), var(--gold-dark));
+      color: var(--rich-black);
+    }
+
+    /* ============================================
+       TEAM SECTION
+    ============================================ */
+    .team {
+      padding: 100px 0;
+      background: var(--pure-white);
+    }
+
+    .team-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 25px;
+    }
+
+    .team-card {
+      text-align: center;
+      transition: 0.4s;
+    }
+
+    .team-card:hover {
+      transform: translateY(-5px);
+    }
+
+    .team-photo {
+      width: 200px;
+      height: 200px;
+      border-radius: 50%;
+      margin: 0 auto 20px;
+      overflow: hidden;
+      border: 3px solid var(--royal-gold);
+      padding: 5px;
+      background: var(--cream-white);
+    }
+
+    .team-photo-inner {
+      width: 100%;
+      height: 100%;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--blush-pink), var(--emerald-green));
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .team-photo-inner i {
+      font-size: 3rem;
+      color: var(--royal-gold);
+    }
+
+    .team-card h3 {
+      font-size: 1.15rem;
+      color: var(--rich-black);
+      margin-bottom: 5px;
+    }
+
+    .team-card .role {
+      color: var(--royal-gold);
+      font-size: 0.85rem;
+      font-weight: 500;
+      margin-bottom: 10px;
+    }
+
+    .team-card .team-social a {
+      color: var(--medium-grey);
+      margin: 0 5px;
+      transition: 0.3s;
+    }
+
+    .team-card .team-social a:hover {
+      color: var(--royal-gold);
+    }
+
+    /* ============================================
+       TESTIMONIALS
+    ============================================ */
+    .testimonials {
+      padding: 100px 0;
+      background: linear-gradient(135deg, var(--rich-black), #2a1a0a);
+    }
+
+    .testimonials .section-title {
+      color: var(--pure-white);
+    }
+
+    .testimonial-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 25px;
+    }
+
+    .testimonial-card {
+      background: rgba(255,255,255,0.05);
+      border: 1px solid rgba(212,175,55,0.15);
+      border-radius: 20px;
+      padding: 30px;
+      transition: 0.4s;
+    }
+
+    .testimonial-card:hover {
+      border-color: var(--royal-gold);
+      background: rgba(255,255,255,0.08);
+    }
+
+    .testimonial-quote {
+      font-size: 2rem;
+      color: var(--royal-gold);
+      margin-bottom: 15px;
+    }
+
+    .testimonial-card p {
+      color: var(--medium-grey);
+      font-size: 0.9rem;
+      line-height: 1.7;
+      margin-bottom: 20px;
+      font-style: italic;
+    }
+
+    .testimonial-author {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .testimonial-avatar {
+      width: 45px;
+      height: 45px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--blush-pink), var(--emerald-green));
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border: 2px solid var(--royal-gold);
+    }
+
+    .testimonial-avatar i {
+      color: var(--royal-gold);
+    }
+
+    .testimonial-author-info h4 {
+      color: var(--pure-white);
+      font-size: 0.95rem;
+    }
+
+    .testimonial-author-info .stars {
+      color: var(--royal-gold);
+      font-size: 0.7rem;
+    }
+
+    /* ============================================
+       BOOKING CTA SECTION
+    ============================================ */
+    .booking-cta {
+      padding: 80px 0;
+      background: linear-gradient(135deg, var(--royal-gold), var(--gold-dark));
+      text-align: center;
+    }
+
+    .booking-cta h2 {
+      font-size: 2.5rem;
+      color: var(--rich-black);
+      margin-bottom: 10px;
+    }
+
+    .booking-cta p {
+      color: rgba(0,0,0,0.6);
+      font-size: 1.1rem;
+      margin-bottom: 30px;
+    }
+
+    .btn-dark {
+      background: var(--rich-black);
+      color: var(--royal-gold);
+      padding: 15px 40px;
+      border-radius: 50px;
+      font-weight: 600;
+      font-size: 1rem;
+      transition: 0.3s;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      border: none;
+      cursor: pointer;
+    }
+
+    .btn-dark:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+    }
+
+    /* ============================================
+       CONTACT SECTION
+    ============================================ */
+    .contact {
+      padding: 100px 0;
+      background: var(--cream-white);
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 50px;
+    }
+
+    .contact-form {
+      background: var(--pure-white);
+      padding: 40px;
+      border-radius: 20px;
+      box-shadow: var(--soft-shadow);
+    }
+
+    .form-group {
+      margin-bottom: 20px;
+    }
+
+    .form-group label {
+      display: block;
+      margin-bottom: 8px;
+      font-size: 0.85rem;
+      font-weight: 500;
+      color: var(--charcoal);
+    }
+
+    .form-group input,
+    .form-group textarea,
+    .form-group select {
+      width: 100%;
+      padding: 12px 18px;
+      border: 1.5px solid #e0e0e0;
+      border-radius: 10px;
+      font-family: var(--font-body);
+      font-size: 0.9rem;
+      transition: 0.3s;
+      background: var(--cream-white);
+    }
+
+    .form-group input:focus,
+    .form-group textarea:focus,
+    .form-group select:focus {
+      outline: none;
+      border-color: var(--royal-gold);
+      box-shadow: 0 0 0 3px rgba(212,175,55,0.1);
+    }
+
+    .form-group textarea {
+      height: 120px;
+      resize: vertical;
+    }
+
+    .form-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 15px;
+    }
+
+    .btn-submit {
+      width: 100%;
+      padding: 14px;
+      background: linear-gradient(135deg, var(--royal-gold), var(--gold-dark));
+      color: var(--rich-black);
+      border: none;
+      border-radius: 50px;
+      font-family: var(--font-body);
+      font-size: 0.95rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .btn-submit:hover {
+      transform: translateY(-2px);
+      box-shadow: var(--gold-shadow);
+    }
+
+    .contact-info {
+      display: flex;
+      flex-direction: column;
+      gap: 25px;
+    }
+
+    .contact-info-card {
+      display: flex;
+      align-items: flex-start;
+      gap: 15px;
+      padding: 25px;
+      background: var(--pure-white);
+      border-radius: 15px;
+      transition: 0.3s;
+      box-shadow: var(--soft-shadow);
+    }
+
+    .contact-info-card:hover {
+      transform: translateX(5px);
+      border-left: 3px solid var(--royal-gold);
+    }
+
+    .contact-icon {
+      width: 50px;
+      height: 50px;
+      background: linear-gradient(135deg, var(--soft-pink), var(--blush-pink));
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .contact-icon i {
+      color: var(--royal-gold);
+      font-size: 1.2rem;
+    }
+
+    .contact-info-card h4 {
+      font-size: 1rem;
+      color: var(--rich-black);
+      margin-bottom: 5px;
+    }
+
+    .contact-info-card p {
+      color: var(--medium-grey);
+      font-size: 0.85rem;
+      line-height: 1.5;
+    }
+
+    .map-container {
+      border-radius: 15px;
+      overflow: hidden;
+      height: 200px;
+      background: linear-gradient(135deg, var(--blush-pink), var(--emerald-green));
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border: 2px solid var(--royal-gold);
+    }
+
+    .map-container i {
+      font-size: 3rem;
+      color: var(--royal-gold);
+    }
+
+    /* ============================================
+       FOOTER
+    ============================================ */
+    .footer {
+      background: var(--deep-black);
+      padding: 60px 0 0;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr 1.5fr;
+      gap: 40px;
+      padding-bottom: 40px;
+      border-bottom: 1px solid rgba(255,255,255,0.1);
+    }
+
+    .footer-brand .logo-text h2 {
+      margin-bottom: 15px;
+    }
+
+    .footer-brand p {
+      color: var(--medium-grey);
+      font-size: 0.85rem;
+      line-height: 1.7;
+      margin-bottom: 20px;
+    }
+
+    .footer-social a {
+      width: 40px;
+      height: 40px;
+      border: 1px solid rgba(212,175,55,0.3);
+      border-radius: 50%;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--royal-gold);
+      margin-right: 10px;
+      transition: 0.3s;
+    }
+
+    .footer-social a:hover {
+      background: var(--royal-gold);
+      color: var(--rich-black);
+    }
+
+    .footer h4 {
+      color: var(--pure-white);
+      font-size: 1.1rem;
+      margin-bottom: 20px;
+      position: relative;
+      padding-bottom: 10px;
+    }
+
+    .footer h4::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 30px;
+      height: 2px;
+      background: var(--royal-gold);
+    }
+
+    .footer-links li {
+      margin-bottom: 12px;
+    }
+
+    .footer-links a {
+      color: var(--medium-grey);
+      font-size: 0.85rem;
+      transition: 0.3s;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .footer-links a:hover {
+      color: var(--royal-gold);
+      padding-left: 5px;
+    }
+
+    .footer-newsletter p {
+      color: var(--medium-grey);
+      font-size: 0.85rem;
+      margin-bottom: 15px;
+    }
+
+    .newsletter-form {
+      display: flex;
+      gap: 10px;
+    }
+
+    .newsletter-form input {
+      flex: 1;
+      padding: 12px 15px;
+      border: 1px solid rgba(212,175,55,0.3);
+      border-radius: 50px;
+      background: rgba(255,255,255,0.05);
+      color: var(--pure-white);
+      font-family: var(--font-body);
+      font-size: 0.85rem;
+    }
+
+    .newsletter-form input::placeholder {
+      color: var(--medium-grey);
+    }
+
+    .newsletter-form input:focus {
+      outline: none;
+      border-color: var(--royal-gold);
+    }
+
+    .newsletter-form button {
+      padding: 12px 20px;
+      background: var(--royal-gold);
+      color: var(--rich-black);
+      border: none;
+      border-radius: 50px;
+      cursor: pointer;
+      font-weight: 600;
+      transition: 0.3s;
+    }
+
+    .newsletter-form button:hover {
+      background: var(--gold-light);
+    }
+
+    .footer-bottom {
+      padding: 20px 0;
+      text-align: center;
+      color: var(--medium-grey);
+      font-size: 0.8rem;
+    }
+
+    .footer-bottom span {
+      color: var(--royal-gold);
+    }
+
+    /* ============================================
+       WHATSAPP FLOATING BUTTON
+    ============================================ */
+    .whatsapp-float {
+      position: fixed;
+      bottom: 30px;
+      right: 30px;
+      width: 60px;
+      height: 60px;
+      background: #25D366;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 4px 15px rgba(37, 211, 102, 0.4);
+      z-index: 999;
+      transition: 0.3s;
+      cursor: pointer;
+    }
+
+    .whatsapp-float:hover {
+      transform: scale(1.1);
+    }
+
+    .whatsapp-float i {
+      color: white;
+      font-size: 1.8rem;
+    }
+
+    /* ============================================
+       RESPONSIVE
+    ============================================ */
+    @media (max-width: 992px) {
+      .nav-links { display: none; }
+      .hero .container { flex-direction: column; text-align: center; }
+      .hero h1 { font-size: 2.5rem; }
+      .hero-desc { margin: 0 auto 30px; }
+      .hero-buttons { justify-content: center; }
+      .hero-stats { justify-content: center; }
+      .hero-image { display: none; }
+      .services-grid { grid-template-columns: repeat(2, 1fr); }
+      .why-grid { grid-template-columns: repeat(2, 1fr); }
+      .about .container { flex-direction: column; }
+      .team-grid { grid-template-columns: repeat(2, 1fr); }
+      .gallery-grid { grid-template-columns: repeat(2, 1fr); }
+      .pricing-grid { grid-template-columns: 1fr; }
+      .pricing-card.featured { transform: scale(1); }
+      .testimonial-grid { grid-template-columns: 1fr; }
+      .contact-grid { grid-template-columns: 1fr; }
+      .footer-grid { grid-template-columns: 1fr 1fr; }
+    }
+
+    @media (max-width: 576px) {
+      .top-bar { display: none; }
+      .hero h1 { font-size: 2rem; }
+      .section-title { font-size: 1.8rem; }
+      .services-grid { grid-template-columns: 1fr; }
+      .why-grid { grid-template-columns: 1fr; }
+      .gallery-grid { grid-template-columns: 1fr 1fr; }
+      .form-row { grid-template-columns: 1fr; }
+      .footer-grid { grid-template-columns: 1fr; }
+      .hero-buttons { flex-direction: column; align-items: center; }
+      .about-features { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- ============================================
+       TOP BAR
+  ============================================ -->
+  <div class="top-bar">
+    <div class="container">
+      <div class="top-bar-left">
+        <span><i class="fas fa-clock"></i> Mon - Sat: 9:00 AM - 9:00 PM</span>
+        <span><i class="fas fa-map-marker-alt"></i> Tamil Nadu, India</span>
+      </div>
+      <div class="top-bar-right">
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-youtube"></i></a>
+        <a href="tel:9384883400"><i class="fas fa-phone"></i> 9384883400</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============================================
+       NAVBAR
+  ============================================ -->
+  <nav class="navbar">
+    <div class="container">
+      <div class="logo">
+        <div class="logo-icon">NK47</div>
+        <div class="logo-text">
+          <h2>NK<span style="color: #F0D978;">47</span></h2>
+          <span>Unisex Salon & Bridal</span>
+        </div>
+      </div>
+      <div class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#services">Services</a>
+        <a href="#about">About</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#pricing">Packages</a>
+        <a href="#team">Team</a>
+        <a href="#contact">Contact</a>
+        <a href="#booking" class="btn-book">Book Now ✨</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ============================================
+       HERO SECTION
+  ============================================ -->
+  <section class="hero" id="home">
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-tagline">Welcome to NK47</div>
+        <h1>
+          Where Beauty
+          <span>Meets Elegance</span>
+        </h1>
+        <p class="hero-desc">
+          Experience premium beauty services at NK47 Unisex Salon & Bridal.
+          From stunning hair transformations to flawless bridal looks,
+          we bring out the best version of you.
+        </p>
+        <div class="hero-buttons">
+          <a href="#booking" class="btn-primary">
+            <i class="fas fa-calendar-check"></i> Book Appointment
+          </a>
+          <a href="#services" class="btn-secondary">
+            <i class="fas fa-spa"></i> Our Services
+          </a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat-item">
+            <div class="stat-number">3.4K+</div>
+            <div class="stat-label">Happy Clients</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-number">50+</div>
+            <div class="stat-label">Services</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-number">4.9</div>
+            <div class="stat-label">Rating ⭐</div>
+          </div>
+        </div>
+      </div>
+      <div class="hero-image">
+        <div class="hero-image-wrapper">
+          <div class="hero-image-placeholder">
+            <i class="fas fa-spa"></i>
+            <p style="font-size:0.9rem;">Salon Hero Image</p>
+            <p style="font-size:0.7rem; color: #888;">Replace with actual photo</p>
+          </div>
+          <div class="floating-card floating-card-1">
+            <div>
+              <div class="stars">⭐⭐⭐⭐⭐</div>
+              <div style="font-size:0.75rem; font-weight:600;">500+ Reviews</div>
+            </div>
+          </div>
+          <div class="floating-card floating-card-2">
+            <i class="fas fa-check-circle"></i>
+            <div style="font-size:0.75rem; font-weight:600; margin-top:5px;">Premium<br>Quality</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       SERVICES SECTION
+  ============================================ -->
+  <section class="services" id="services">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">What We Offer</span>
+        <h2 class="section-title">Our Premium Services</h2>
+        <div class="gold-line"></div>
+        <p class="section-subtitle">Discover our range of beauty and wellness services tailored for you</p>
+      </div>
+      <div class="services-grid">
+        <div class="service-card">
+          <div class="service-icon">
+            <i class="fas fa-cut"></i>
+          </div>
+          <h3>Hair Care</h3>
+          <p>Expert haircuts, styling, coloring, and treatments for all hair types</p>
+          <div class="service-price">Starting ₹299</div>
+          <a href="#" class="service-link">View Details <i class="fas fa-arrow-right"></i></a>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">
+            <i class="fas fa-spa"></i>
+          </div>
+          <h3>Skin Care</h3>
+          <p>Facials, cleanups, skin treatments & advanced derma solutions</p>
+          <div class="service-price">Starting ₹499</div>
+          <a href="#" class="service-link">View Details <i class="fas fa-arrow-right"></i></a>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">
+            <i class="fas fa-hand-sparkles"></i>
+          </div>
+          <h3>Body Care</h3>
+          <p>Full body spa, massage, waxing & body polishing services</p>
+          <div class="service-price">Starting ₹599</div>
+          <a href="#" class="service-link">View Details <i class="fas fa-arrow-right"></i></a>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">
+            <i class="fas fa-crown"></i>
+          </div>
+          <h3>Bridal</h3>
+          <p>Complete bridal makeup, mehendi, saree draping & grooming packages</p>
+          <div class="service-price">Starting ₹4,999</div>
+          <a href="#" class="service-link">View Details <i class="fas fa-arrow-right"></i></a>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">
+            <i class="fas fa-paint-brush"></i>
+          </div>
+          <h3>Makeup</h3>
+          <p>Party makeup, HD makeup, airbrush makeup for every occasion</p>
+          <div class="service-price">Starting ₹999</div>
+          <a href="#" class="service-link">View Details <i class="fas fa-arrow-right"></i></a>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">
+            <i class="fas fa-hand-holding-heart"></i>
+          </div>
+          <h3>Nail Art</h3>
+          <p>Manicure, pedicure, gel nails, nail extensions & nail art designs</p>
+          <div class="service-price">Starting ₹399</div>
+          <a href="#" class="service-link">View Details <i class="fas fa-arrow-right"></i></a>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">
+            <i class="fas fa-male"></i>
+          </div>
+          <h3>Men's Grooming</h3>
+          <p>Haircut, beard styling, facial, hair spa & grooming packages for men</p>
+          <div class="service-price">Starting ₹199</div>
+          <a href="#" class="service-link">View Details <i class="fas fa-arrow-right"></i></a>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">
+            <i class="fas fa-magic"></i>
+          </div>
+          <h3>Hair Treatment</h3>
+          <p>Keratin, smoothening, rebonding, botox & hair fall treatments</p>
+          <div class="service-price">Starting ₹1,999</div>
+          <a href="#" class="service-link">View Details <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       ABOUT SECTION
+  ============================================ -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="about-image">
+        <div class="about-img-box">
+          <i class="fas fa-store"></i>
+        </div>
+        <div class="experience-badge">
+          <span class="number">5+</span>
+          <span class="text">Years<br>Experience</span>
+        </div>
+      </div>
+      <div class="about-content">
+        <span class="section-tag">About Us</span>
+        <h2 class="section-title">The Story Behind NK47</h2>
+        <div class="gold-line"></div>
+        <p>
+          NK47 Unisex Salon & Bridal was founded by <strong>Kowsalya Nithyanantham</strong>
+          with a vision to provide premium beauty services in Tamil Nadu. We believe
+          everyone deserves to look and feel their best.
+        </p>
+        <p>
+          Our salon combines luxury with comfort — from our signature pink walls
+          to our elegant emerald green interiors — creating a warm and welcoming
+          space where beauty transformations happen every day.
+        </p>
+        <div class="about-features">
+          <div class="about-feature-item">
+            <i class="fas fa-check-circle"></i>
+            <span>Premium Products</span>
+          </div>
+          <div class="about-feature-item">
+            <i class="fas fa-check-circle"></i>
+            <span>Expert Stylists</span>
+          </div>
+          <div class="about-feature-item">
+            <i class="fas fa-check-circle"></i>
+            <span>Hygiene First</span>
+          </div>
+          <div class="about-feature-item">
+            <i class="fas fa-check-circle"></i>
+            <span>Luxury Experience</span>
+          </div>
+          <div class="about-feature-item">
+            <i class="fas fa-check-circle"></i>
+            <span>Affordable Pricing</span>
+          </div>
+          <div class="about-feature-item">
+            <i class="fas fa-check-circle"></i>
+            <span>Unisex Services</span>
+          </div>
+        </div>
+        <a href="#" class="btn-primary" style="margin-top: 10px;">
+          Learn More <i class="fas fa-arrow-right"></i>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       WHY CHOOSE US
+  ============================================ -->
+  <section class="why-us">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Why NK47</span>
+        <h2 class="section-title">Why Choose Us</h2>
+        <div class="gold-line"></div>
+        <p class="section-subtitle" style="color: var(--medium-grey);">What makes NK47 the premium choice in Tamil Nadu</p>
+      </div>
+      <div class="why-grid">
+        <div class="why-card">
+          <div class="why-card-icon">
+            <i class="fas fa-award"></i>
+          </div>
+          <h3>Premium Quality</h3>
+          <p>We use only the finest international and professional-grade beauty products</p>
+        </div>
+        <div class="why-card">
+          <div class="why-card-icon">
+            <i class="fas fa-user-tie"></i>
+          </div>
+          <h3>Expert Team</h3>
+          <p>Our certified stylists bring years of experience and artistic excellence</p>
+        </div>
+        <div class="why-card">
+          <div class="why-card-icon">
+            <i class="fas fa-shield-alt"></i>
+          </div>
+          <h3>100% Hygienic</h3>
+          <p>Sanitized tools, clean environment, and safety-first approach always</p>
+        </div>
+        <div class="why-card">
+          <div class="why-card-icon">
+            <i class="fas fa-heart"></i>
+          </div>
+          <h3>Luxury Comfort</h3>
+          <p>Relax in our beautifully designed space with premium ambiance</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       GALLERY SECTION
+  ============================================ -->
+  <section class="gallery" id="gallery">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Our Work</span>
+        <h2 class="section-title">Beauty Gallery</h2>
+        <div class="gold-line"></div>
+        <p class="section-subtitle">See the transformations and our salon ambiance</p>
+      </div>
+      <div class="gallery-filters">
+        <button class="filter-btn active">All</button>
+        <button class="filter-btn">Hair</button>
+        <button class="filter-btn">Skin</button>
+        <button class="filter-btn">Bridal</button>
+        <button class="filter-btn">Salon</button>
+      </div>
+      <div class="gallery-grid">
+        <div class="gallery-item">
+          <div class="gallery-item-inner">
+            <i class="fas fa-cut"></i>
+            <span>Hair Transformation</span>
+          </div>
+          <div class="gallery-overlay"><span>Hair Styling</span></div>
+        </div>
+        <div class="gallery-item">
+          <div class="gallery-item-inner" style="background: linear-gradient(135deg, #F4C2C2, #FFD1DC);">
+            <i class="fas fa-spa"></i>
+            <span>Facial Treatment</span>
+          </div>
+        </div>
+        <div class="gallery-item">
+          <div class="gallery-item-inner" style="background: linear-gradient(135deg, #A8D5BA, #87CEAB);">
+            <i class="fas fa-crown"></i>
+            <span>Bridal Makeup</span>
+          </div>
+        </div>
+        <div class="gallery-item">
+          <div class="gallery-item-inner" style="background: linear-gradient(135deg, #FFD1DC, #F4C2C2);">
+            <i class="fas fa-store"></i>
+            <span>Salon Interior</span>
+          </div>
+        </div>
+        <div class="gallery-item">
+          <div class="gallery-item-inner" style="background: linear-gradient(135deg, #D4AF37, #F0D978);">
+            <i class="fas fa-paint-brush"></i>
+            <span>Party Makeup</span>
+          </div>
+        </div>
+        <div class="gallery-item">
+          <div class="gallery-item-inner" style="background: linear-gradient(135deg, #87CEAB, #A8D5BA);">
+            <i class="fas fa-magic"></i>
+            <span>Hair Color</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       PRICING / PACKAGES
+  ============================================ -->
+  <section class="pricing" id="pricing">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Our Packages</span>
+        <h2 class="section-title">Membership Plans</h2>
+        <div class="gold-line"></div>
+        <p class="section-subtitle">Choose the perfect plan for your beauty needs</p>
+      </div>
+      <div class="pricing-grid">
+        <div class="pricing-card">
+          <h3>Silver</h3>
+          <p style="color: var(--medium-grey); font-size: 0.85rem;">Basic Beauty Care</p>
+          <div class="pricing-amount">₹2,999 <small>/3 months</small></div>
+          <ul class="pricing-features">
+            <li><i class="fas fa-check"></i> 3 Haircuts</li>
+            <li><i class="fas fa-check"></i> 2 Facials</li>
+            <li><i class="fas fa-check"></i> 1 Hair Spa</li>
+            <li><i class="fas fa-check"></i> 10% Off All Services</li>
+            <li><i class="fas fa-times"></i> Bridal Package</li>
+            <li><i class="fas fa-times"></i> Priority Booking</li>
+          </ul>
+          <button class="btn-pricing">Choose Silver</button>
+        </div>
+        <div class="pricing-card featured">
+          <div class="pricing-badge">Most Popular</div>
+          <h3>Gold</h3>
+          <p style="color: var(--medium-grey); font-size: 0.85rem;">Premium Beauty Care</p>
+          <div class="pricing-amount">₹5,999 <small>/6 months</small></div>
+          <ul class="pricing-features">
+            <li><i class="fas fa-check"></i> 6 Haircuts</li>
+            <li><i class="fas fa-check"></i> 4 Facials</li>
+            <li><i class="fas fa-check"></i> 3 Hair Spa</li>
+            <li><i class="fas fa-check"></i> 20% Off All Services</li>
+            <li><i class="fas fa-check"></i> 1 Free Makeup</li>
+            <li><i class="fas fa-check"></i> Priority Booking</li>
+          </ul>
+          <button class="btn-pricing">Choose Gold ⭐</button>
+        </div>
+        <div class="pricing-card">
+          <h3>Platinum</h3>
+          <p style="color: var(--medium-grey); font-size: 0.85rem;">Royal Beauty Experience</p>
+          <div class="pricing-amount">₹9,999 <small>/year</small></div>
+          <ul class="pricing-features">
+            <li><i class="fas fa-check"></i> Unlimited Haircuts</li>
+            <li><i class="fas fa-check"></i> 8 Facials</li>
+            <li><i class="fas fa-check"></i> 6 Hair Spa</li>
+            <li><i class="fas fa-check"></i> 30% Off All Services</li>
+            <li><i class="fas fa-check"></i> Bridal Discount 15%</li>
+            <li><i class="fas fa-check"></i> VIP Priority Booking</li>
+          </ul>
+          <button class="btn-pricing">Choose Platinum</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       TEAM SECTION
+  ============================================ -->
+  <section class="team" id="team">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Our Experts</span>
+        <h2 class="section-title">Meet Our Team</h2>
+        <div class="gold-line"></div>
+        <p class="section-subtitle">Talented professionals dedicated to making you look amazing</p>
+      </div>
+      <div class="team-grid">
+        <div class="team-card">
+          <div class="team-photo">
+            <div class="team-photo-inner">
+              <i class="fas fa-user"></i>
+            </div>
+          </div>
+          <h3>Kowsalya</h3>
+          <div class="role">Founder & Lead Stylist</div>
+          <div class="team-social">
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+          </div>
+        </div>
+        <div class="team-card">
+          <div class="team-photo">
+            <div class="team-photo-inner">
+              <i class="fas fa-user"></i>
+            </div>
+          </div>
+          <h3>Stylist Name</h3>
+          <div class="role">Senior Hair Stylist</div>
+          <div class="team-social">
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+          </div>
+        </div>
+        <div class="team-card">
+          <div class="team-photo">
+            <div class="team-photo-inner">
+              <i class="fas fa-user"></i>
+            </div>
+          </div>
+          <h3>Stylist Name</h3>
+          <div class="role">Bridal Makeup Artist</div>
+          <div class="team-social">
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+          </div>
+        </div>
+        <div class="team-card">
+          <div class="team-photo">
+            <div class="team-photo-inner">
+              <i class="fas fa-user"></i>
+            </div>
+          </div>
+          <h3>Stylist Name</h3>
+          <div class="role">Skin Care Specialist</div>
+          <div class="team-social">
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       TESTIMONIALS
+  ============================================ -->
+  <section class="testimonials">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Testimonials</span>
+        <h2 class="section-title">What Our Clients Say</h2>
+        <div class="gold-line"></div>
+      </div>
+      <div class="testimonial-grid">
+        <div class="testimonial-card">
+          <div class="testimonial-quote">"</div>
+          <p>Amazing experience at NK47! The bridal makeup was absolutely stunning. Kowsalya and her team are incredibly talented. Highly recommended!</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar"><i class="fas fa-user"></i></div>
+            <div class="testimonial-author-info">
+              <h4>Priya Sundaram</h4>
+              <div class="stars">⭐⭐⭐⭐⭐</div>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-quote">"</div>
+          <p>Best salon in town! The ambiance is so relaxing, and the hair treatment I got was phenomenal. Will definitely be coming back for more!</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar"><i class="fas fa-user"></i></div>
+            <div class="testimonial-author-info">
+              <h4>Ramesh Kumar</h4>
+              <div class="stars">⭐⭐⭐⭐⭐</div>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-quote">"</div>
+          <p>I love the premium feel of NK47. The facial treatment was so refreshing, and the staff is very professional. A true luxury salon experience!</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar"><i class="fas fa-user"></i></div>
+            <div class="testimonial-author-info">
+              <h4>Divya Lakshmi</h4>
+              <div class="stars">⭐⭐⭐⭐⭐</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       BOOKING CTA
+  ============================================ -->
+  <section class="booking-cta" id="booking">
+    <div class="container">
+      <h2>Ready to Look Your Best?</h2>
+      <p>Book your appointment today and experience premium beauty services at NK47</p>
+      <button class="btn-dark">
+        <i class="fas fa-calendar-check"></i> Book Your Appointment Now
+      </button>
+    </div>
+  </section>
+
+  <!-- ============================================
+       CONTACT SECTION
+  ============================================ -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Get In Touch</span>
+        <h2 class="section-title">Contact Us</h2>
+        <div class="gold-line"></div>
+        <p class="section-subtitle">We'd love to hear from you. Reach out to us anytime!</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-form">
+          <div class="form-row">
+            <div class="form-group">
+              <label>Your Name</label>
+              <input type="text" placeholder="Enter your name">
+            </div>
+            <div class="form-group">
+              <label>Phone Number</label>
+              <input type="tel" placeholder="Enter phone number">
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Email Address</label>
+            <input type="email" placeholder="Enter your email">
+          </div>
+          <div class="form-group">
+            <label>Service Interested In</label>
+            <select>
+              <option>Select a service</option>
+              <option>Hair Care</option>
+              <option>Skin Care</option>
+              <option>Body Care</option>
+              <option>Bridal Makeup</option>
+              <option>Men's Grooming</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Your Message</label>
+            <textarea placeholder="Tell us what you need..."></textarea>
+          </div>
+          <button class="btn-submit">
+            <i class="fas fa-paper-plane"></i> Send Message
+          </button>
+        </div>
+        <div class="contact-info">
+          <div class="contact-info-card">
+            <div class="contact-icon">
+              <i class="fas fa-map-marker-alt"></i>
+            </div>
+            <div>
+              <h4>Visit Our Salon</h4>
+              <p>NK47 Unisex Salon & Bridal<br>Tamil Nadu, India</p>
+            </div>
+          </div>
+          <div class="contact-info-card">
+            <div class="contact-icon">
+              <i class="fas fa-phone-alt"></i>
+            </div>
+            <div>
+              <h4>Call Us</h4>
+              <p>+91 93848 83400<br>Mon - Sat, 9AM - 9PM</p>
+            </div>
+          </div>
+          <div class="contact-info-card">
+            <div class="contact-icon">
+              <i class="fab fa-whatsapp"></i>
+            </div>
+            <div>
+              <h4>WhatsApp</h4>
+              <p>+91 93848 83400<br>Quick replies guaranteed!</p>
+            </div>
+          </div>
+          <div class="contact-info-card">
+            <div class="contact-icon">
+              <i class="fab fa-instagram"></i>
+            </div>
+            <div>
+              <h4>Follow Us</h4>
+              <p>@nk47_unisexsalon<br>3.4K+ Followers</p>
+            </div>
+          </div>
+          <div class="map-container">
+            <i class="fas fa-map-marked-alt"></i>
+            <!-- Replace with actual Google Maps embed -->
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       FOOTER
+  ============================================ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="logo-text">
+            <h2 style="font-family: var(--font-heading); color: var(--royal-gold);">NK<span style="color: var(--gold-light);">47</span></h2>
+            <span style="color: var(--medium-grey); font-size: 0.7rem; letter-spacing: 3px;">UNISEX SALON & BRIDAL</span>
+          </div>
+          <p>Your premium destination for beauty and wellness in Tamil Nadu. Experience luxury, comfort, and transformation at NK47.</p>
+          <div class="footer-social">
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-youtube"></i></a>
+            <a href="#"><i class="fab fa-whatsapp"></i></a>
+          </div>
+        </div>
+        <div>
+          <h4>Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="#"><i class="fas fa-chevron-right" style="font-size:0.6rem;"></i> Home</a></li>
+            <li><a href="#"><i class="fas fa-chevron-right" style="font-size:0.6rem;"></i> Services</a></li>
+            <li><a href="#"><i class="fas fa-chevron-right" style="font-size:0.6rem;"></i> About Us</a></li>
+            <li><a href="#"><i class="fas fa-chevron-right" style="font-size:0.6rem;"></i> Gallery</a></li>
+            <li><a href="#"><i class="fas fa-chevron-right" style="font-size:0.6rem;"></i> Book Now</a></li>
+            <li><a href="#"><i class="fas fa-chevron-right" style="font-size:0.6rem;"></i> Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Services</h4>
+          <ul class="footer-links">
+            <li><a href="#">Hair Care</a></li>
+            <li><a href="#">Skin Care</a></li>
+            <li><a href="#">Body Care</a></li>
+            <li><a href="#">Bridal Makeup</a></li>
+            <li><a href="#">Men's Grooming</a></li>
+            <li><a href="#">Nail Art</a></li>
+          </ul>
+        </div>
+        <div class="footer-newsletter">
+          <h4>Newsletter</h4>
+          <p>Subscribe to get updates on offers, beauty tips, and more!</p>
+          <div class="newsletter-form">
+            <input type="email" placeholder="Your email...">
+            <button><i class="fas fa-paper-plane"></i></button>
+          </div>
+          <div style="margin-top: 25px;">
+            <h4>Working Hours</h4>
+            <p style="color: var(--medium-grey); font-size: 0.85rem;">
+              Mon - Sat: 9:00 AM - 9:00 PM<br>
+              Sunday: 10:00 AM - 6:00 PM
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 <span>NK47 Unisex Salon & Bridal</span>. All Rights Reserved. | Designed with ❤️</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============================================
+       WHATSAPP FLOATING BUTTON
+  ============================================ -->
+  <a href="https://wa.me/919384883400" target="_blank" class="whatsapp-float">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+
+</body>
+</html>
